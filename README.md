@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-Hi, I'm Swapnil. I build web apps end to end, wire up AI pipelines, and do a bit of AI red teaming. The portrait up there is more than 2,000 characters of plain text, so zoom in.
+Hi, I'm Swapnil. I build web apps end to end, wire up AI pipelines, run my own Linux server, and do a bit of AI red teaming. The portrait up there is more than 2,000 characters of plain text, so zoom in.
 
 <a href="https://www.swapnilbiswas.space/"><img src="assets/link-portfolio.svg" height="40" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/swapnil-biswass/"><img src="assets/link-linkedin.svg" height="40" alt="LinkedIn"></a>
@@ -13,7 +13,7 @@ Hi, I'm Swapnil. I build web apps end to end, wire up AI pipelines, and do a bit
 
 ## The periodic table of my stack
 
-The number on each tile is how many of my GitHub projects use it, counted from the code and not from vibes.
+The number on each tile is how many of my GitHub projects use it, counted from the code and not from vibes. The server row has no numbers because there's only one server, and I set it up myself.
 
 <p>
 <picture>
@@ -29,7 +29,8 @@ The number on each tile is how many of my GitHub projects use it, counted from t
 - **Frontend:** React, TypeScript, JavaScript, Tailwind, Next.js, Framer Motion, Vite, GSAP, Three.js
 - **Backend and data:** FastAPI, Pydantic, SQLite, PostgreSQL, Prisma, Supabase, NextAuth, Express, TigerGraph
 - **AI:** Python, PyTorch, Transformers, OpenCV, scikit-learn, Whisper, MCP, FAISS, Isaac Sim
-- **Shipping, mobile and web3:** Docker, Vercel, Cloudflare, GitHub Actions, Solidity, Kubernetes, FFmpeg, Flutter, Kotlin
+- **Shipping, mobile and web3:** Docker, Vercel, Resend, GitHub Actions, Solidity, Kubernetes, FFmpeg, Flutter, Kotlin
+- **My own Linux server:** Ubuntu, nginx, PM2, Cloudflare Tunnel, Tailscale
 - **Unstable, handle with care:** direct prompt injection, indirect prompt injection, agent hijacking
 
 </details>
@@ -46,5 +47,7 @@ The number on each tile is how many of my GitHub projects use it, counted from t
 <a href="https://github.com/Swapnil-Biswas/gray-swan-bulk-downloader"><img src="assets/card-grayswan.svg" width="411" alt="Arena export: a Chrome extension that saves all your Gray Swan Arena chats in one zip. JavaScript, zero dependencies."></a>
 
 Live right now: [CertGen](https://www.certificategenerator.space/), [CampusCast](https://www.campuscast.space/) and [HireCrew](https://hirecrew.si/). CampusCast, HireCrew, ARROHA and the robot are team projects.
+
+CertGen runs on my own Linux server. I set the whole thing up myself: nginx in front, PM2 keeping the app up, and a Cloudflare Tunnel getting it online.
 
 I've also had [six PRs merged into Dreamshift](https://github.com/dreamshiftdev/dreamshift/pulls?q=is%3Apr+author%3ASwapnil-Biswas+is%3Amerged). Mostly text bugs: `müller.de` opening a search instead of the site, `@jose` not finding José, one backslash eating the rest of the line.

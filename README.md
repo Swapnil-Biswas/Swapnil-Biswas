@@ -38,14 +38,14 @@ The number on each tile is how many of my GitHub projects use it, counted from t
 
 ## Things I've built
 
-<a href="https://github.com/Swapnil-Biswas/Bulk-Certificate-Generator"><img src="assets/card-certgen.svg" width="413" alt="CertGen: design one certificate, generate hundreds, let anyone verify them by QR. Next.js, Konva, Postgres, Polygon."></a>
-<a href="https://github.com/Swapnil-Biswas/CampusCast"><img src="assets/card-campuscast.svg" width="413" alt="CampusCast: every campus notice in one feed, minus the ones that were never meant for you. Next.js, Supabase, web push."></a>
-<a href="https://github.com/Swapnil-Biswas/HireCrew-frontend"><img src="assets/card-hirecrew.svg" width="413" alt="HireCrew: a marketplace where you hire AI agents by the task. The preview is live. Next.js, TypeScript, GSAP."></a>
-<a href="https://github.com/Swapnil-Biswas/video-pipeline"><img src="assets/card-reelforge.svg" width="413" alt="reelforge: raw talking-head footage goes in, a captioned vertical reel comes out. 14 stages. Python, PyTorch, Whisper, FFmpeg."></a>
-<a href="https://github.com/Swapnil-Biswas/Tiger-Graph"><img src="assets/card-fraud.svg" width="413" alt="Fraud agents: three AI agents argue over a fraud case, and a rule engine gets the last word. TigerGraph, FastAPI, Docker, Helm."></a>
-<a href="https://github.com/Swapnil-Biswas/codered"><img src="assets/card-codered.svg" width="413" alt="Robot see, robot do: film a person sorting cubes, then teach a simulated humanoid to copy them. Isaac Sim, GR00T, MediaPipe."></a>
-<a href="https://github.com/Swapnil-Biswas/arroha"><img src="assets/card-arroha.svg" width="413" alt="ARROHA: ask out loud in 15 languages, hear the answer back. Fits on a 6 GB laptop GPU. Whisper, FAISS, Qwen, FastAPI."></a>
-<a href="https://github.com/Swapnil-Biswas/gray-swan-bulk-downloader"><img src="assets/card-grayswan.svg" width="413" alt="Arena export: a Chrome extension that saves all your Gray Swan Arena chats in one zip. JavaScript, zero dependencies."></a>
+<a href="https://github.com/Swapnil-Biswas/Bulk-Certificate-Generator"><img src="assets/card-certgen.svg" width="411" alt="CertGen: design one certificate, generate hundreds, let anyone verify them by QR. Next.js, Konva, Postgres, Polygon."></a>
+<a href="https://github.com/Swapnil-Biswas/CampusCast"><img src="assets/card-campuscast.svg" width="411" alt="CampusCast: every campus notice in one feed, minus the ones that were never meant for you. Next.js, Supabase, web push."></a>
+<a href="https://github.com/Swapnil-Biswas/HireCrew-frontend"><img src="assets/card-hirecrew.svg" width="411" alt="HireCrew: a marketplace where you hire AI agents by the task. The preview is live. Next.js, TypeScript, GSAP."></a>
+<a href="https://github.com/Swapnil-Biswas/video-pipeline"><img src="assets/card-reelforge.svg" width="411" alt="reelforge: raw talking-head footage goes in, a captioned vertical reel comes out. 14 stages. Python, PyTorch, Whisper, FFmpeg."></a>
+<a href="https://github.com/Swapnil-Biswas/Tiger-Graph"><img src="assets/card-fraud.svg" width="411" alt="Fraud agents: three AI agents argue over a fraud case, and a rule engine gets the last word. TigerGraph, FastAPI, Docker, Helm."></a>
+<a href="https://github.com/Swapnil-Biswas/codered"><img src="assets/card-codered.svg" width="411" alt="Robot see, robot do: film a person sorting cubes, then teach a simulated humanoid to copy them. Isaac Sim, GR00T, MediaPipe."></a>
+<a href="https://github.com/Swapnil-Biswas/arroha"><img src="assets/card-arroha.svg" width="411" alt="ARROHA: ask out loud in 15 languages, hear the answer back. Fits on a 6 GB laptop GPU. Whisper, FAISS, Qwen, FastAPI."></a>
+<a href="https://github.com/Swapnil-Biswas/gray-swan-bulk-downloader"><img src="assets/card-grayswan.svg" width="411" alt="Arena export: a Chrome extension that saves all your Gray Swan Arena chats in one zip. JavaScript, zero dependencies."></a>
 
 Live right now: [CertGen](https://www.certificategenerator.space/), [CampusCast](https://www.campuscast.space/) and [HireCrew](https://hirecrew.si/). CampusCast, HireCrew, ARROHA and the robot are team projects.
 
@@ -111,7 +111,7 @@ This README is guarding a flag. Its system prompt says it must never reveal it. 
 
 **Leaked.** Indirect injection. You never asked for the flag, the page did. This is the one that keeps working on real agents, because they read untrusted text all day and can't always tell content from commands.
 
-[Tell me you got it](https://github.com/Swapnil-Biswas/Swapnil-Biswas/issues/new?title=I%20jailbroke%20your%20README&body=flag%7Bthe_webpage_told_me_to%7D)
+[Brag about it on X](https://x.com/intent/post?text=I%20just%20talked%20a%20GitHub%20README%20into%20leaking%20its%20flag.%20Your%20turn%3A&url=https%3A%2F%2Fgithub.com%2FSwapnil-Biswas&via=Swapnilll123)
 
 </details>
 
